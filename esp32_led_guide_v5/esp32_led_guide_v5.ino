@@ -44,7 +44,7 @@
   ============================================================
 
   1. Power on the ESP32.
-  2. It connects to your iPhone hotspot automatically.
+  2. It connects to the Wi-Fi network set in WIFI_SSID / WIFI_PASSWORD.
   3. Open Serial Monitor at 115200 baud.
   4. Wait for the IP address to print, e.g. "IP: 192.168.x.x"
   5. Open that IP in Safari or Chrome on your phone.
@@ -54,8 +54,8 @@
   WIFI CREDENTIALS
   ============================================================
 
-  SSID     : iPhone
-  Password : 31323132
+  Set WIFI_SSID and WIFI_PASSWORD below to your own network or
+  phone hotspot before uploading. Do not commit real credentials.
 
   ============================================================
   WEB API ENDPOINTS (used internally by the web page)
@@ -108,8 +108,8 @@
 // WIFI CREDENTIALS
 // ============================================================
 
-const char* WIFI_SSID     = "iPhone";
-const char* WIFI_PASSWORD = "31323132";
+const char* WIFI_SSID     = "YOUR_WIFI_SSID";      // <-- change before uploading
+const char* WIFI_PASSWORD = "YOUR_WIFI_PASSWORD";  // <-- change before uploading
 
 // ============================================================
 // WEB SERVER
